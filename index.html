@@ -41,8 +41,18 @@ details{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margi
 .marquee{display:flex;gap:10px;flex-wrap:wrap}.chip{border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;color:#fff}
 .chip:nth-child(6n+1){background:var(--red)}.chip:nth-child(6n+2){background:var(--orange)}.chip:nth-child(6n+3){background:var(--yellow);color:#111}.chip:nth-child(6n+4){background:var(--green)}.chip:nth-child(6n+5){background:var(--purple)}.chip:nth-child(6n){background:var(--black)}
 :focus-visible{outline:3px solid var(--purple);outline-offset:3px}
-.popular{border:2px solid var(--purple)!important;position:relative}.popular:before{content:'MOST POPULAR';position:absolute;top:-13px;inset-inline-start:18px;background:var(--purple);color:#fff;padding:3px 10px;border-radius:99px;font-size:11px;font-weight:800}.proof{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-weight:700;border-block:1px dashed var(--line);padding:16px 0}.final{background:linear-gradient(120deg,var(--black),var(--purple));color:#fff;border-radius:26px;padding:36px}.final .muted{color:#e7e5e4}</style></head><body>
-<header><div class="wrap"><nav><div class="brand">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
+.popular{border:2px solid var(--purple)!important;position:relative}.popular:before{content:'MOST POPULAR';position:absolute;top:-13px;inset-inline-start:18px;background:var(--purple);color:#fff;padding:3px 10px;border-radius:99px;font-size:11px;font-weight:800}.proof{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-weight:700;border-block:1px dashed var(--line);padding:16px 0}.final{background:linear-gradient(120deg,var(--black),var(--purple));color:#fff;border-radius:26px;padding:36px}.final .muted{color:#e7e5e4}
+/* v3.1 RTL fixes: logo + chart titles must not clip in Persian */
+.brand{direction:ltr;unicode-bidi:isolate;white-space:nowrap;flex:none}
+nav{gap:14px}nav>div:last-child{display:flex;gap:8px;flex:none}nav button{white-space:nowrap}
+svg{direction:ltr;unicode-bidi:isolate;overflow:visible}
+.svgtext{direction:ltr;unicode-bidi:isolate;text-anchor:start}
+[dir=rtl] .eyebrow,[dir=rtl] th{letter-spacing:0;text-transform:none}
+[dir=rtl] h1{line-height:1.25}[dir=rtl] h2,[dir=rtl] h3{line-height:1.4}
+.panel{overflow:hidden}
+@media(max-width:520px){.brand{font-size:15px}nav button{padding:6px 10px;font-size:13px}.wrap{padding:0 16px}}
+</style></head><body>
+<header><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
 <main class="wrap">
 <div class="hero"><div>
 <div class="eyebrow" data-en="Written deliverables · Part-time · Shiraz, Iran" data-fa="تحویل نوشتاری · پاره‌وقت · شیراز، ایران"></div>
@@ -51,7 +61,7 @@ details{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margi
 <div class="badges"><span class="badge"><i></i>Available part-time</span><span class="badge">Written only</span><span class="badge">Sample first</span><span class="badge">QA checked</span></div><a class="cta" href="competitor.html" data-en="See competitor research" data-fa="تحقیق رقبا را ببین"></a><a class="ghost" href="https://github.com/sasanm4">GitHub</a>
 </div>
 <div class="panel" aria-label="Illustrative deliverable dashboard">
-<svg viewBox="0 0 520 330" role="img"><text x="18" y="28" class="svgtext">DELIVERABLE MAP · illustrative</text>
+<svg dir="ltr" viewBox="0 0 520 330" role="img"><text x="18" y="28" class="svgtext">DELIVERABLE MAP · illustrative</text>
 <line x1="40" y1="270" x2="490" y2="270" class="svgline"/><line x1="40" y1="210" x2="490" y2="210" class="svgline"/><line x1="40" y1="150" x2="490" y2="150" class="svgline"/><line x1="40" y1="90" x2="490" y2="90" class="svgline"/>
 <rect x="70" y="170" width="52" height="100" rx="8" fill="var(--chart3)"/><rect x="160" y="130" width="52" height="140" rx="8" fill="var(--chart1)"/><rect x="250" y="95" width="52" height="175" rx="8" fill="var(--chart2)"/><rect x="340" y="60" width="52" height="210" rx="8" fill="var(--chart1)"/>
 <polyline points="96,165 186,120 276,88 366,52 455,38" fill="none" stroke="var(--accent2)" stroke-width="3"/><circle cx="455" cy="38" r="6" fill="var(--accent2)"/>
@@ -66,9 +76,9 @@ details{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margi
 
 <section><div class="eyebrow">Services</div><h2 data-en="What I can take off your desk" data-fa="چه کاری را از روی میزتان برمی‌دارم"></h2>
 <div class="grid">
-<article class="card"><div class="icon">◈</div><h3 data-en="Competitor research" data-fa="تحقیق رقبا"></h3><p data-en="Structured matrices comparing pricing, features, positioning and gaps — with sources and a short decision summary." data-fa="ماتریس ساخت‌یافته قیمت، امکانات، جایگاه و شکاف‌ها، همراه منبع و خلاصه تصمیم."></p><svg viewBox="0 0 260 70"><rect x="10" y="38" width="38" height="22" fill="var(--chart3)"/><rect x="70" y="24" width="38" height="36" fill="var(--chart1)"/><rect x="130" y="12" width="38" height="48" fill="var(--chart2)"/><rect x="190" y="28" width="38" height="32" fill="var(--chart1)"/></svg></article>
-<article class="card"><div class="icon">▦</div><h3 data-en="Excel & PDF data" data-fa="داده اکسل و PDF"></h3><p data-en="Messy tables cleaned, reconciled and turned into dashboards with QA checks and a change log." data-fa="جدول‌های به‌هم‌ریخته پاک‌سازی و تطبیق داده می‌شوند و داشبورد با کنترل کیفیت تحویل می‌گیرید."></p><svg viewBox="0 0 260 70"><polyline points="10,58 60,44 110,48 160,26 210,18 250,8" fill="none" stroke="var(--chart1)" stroke-width="3"/><circle cx="250" cy="8" r="5" fill="var(--chart2)"/></svg></article>
-<article class="card"><div class="icon">✎</div><h3 data-en="Support writing" data-fa="نوشتار پشتیبانی"></h3><p data-en="Help-centre articles, macros and ticket summaries for wallet, KYC/AML and transaction topics." data-fa="مقاله مرکز راهنما، پاسخ آماده و خلاصه تیکت برای کیف پول، احراز هویت و تراکنش."></p><svg viewBox="0 0 260 70"><rect x="10" y="12" width="150" height="10" rx="5" fill="var(--chart1)"/><rect x="10" y="32" width="210" height="10" rx="5" fill="var(--chart3)"/><rect x="10" y="52" width="110" height="10" rx="5" fill="var(--chart2)"/></svg></article>
+<article class="card"><div class="icon">◈</div><h3 data-en="Competitor research" data-fa="تحقیق رقبا"></h3><p data-en="Structured matrices comparing pricing, features, positioning and gaps — with sources and a short decision summary." data-fa="ماتریس ساخت‌یافته قیمت، امکانات، جایگاه و شکاف‌ها، همراه منبع و خلاصه تصمیم."></p><svg dir="ltr" viewBox="0 0 260 70"><rect x="10" y="38" width="38" height="22" fill="var(--chart3)"/><rect x="70" y="24" width="38" height="36" fill="var(--chart1)"/><rect x="130" y="12" width="38" height="48" fill="var(--chart2)"/><rect x="190" y="28" width="38" height="32" fill="var(--chart1)"/></svg></article>
+<article class="card"><div class="icon">▦</div><h3 data-en="Excel & PDF data" data-fa="داده اکسل و PDF"></h3><p data-en="Messy tables cleaned, reconciled and turned into dashboards with QA checks and a change log." data-fa="جدول‌های به‌هم‌ریخته پاک‌سازی و تطبیق داده می‌شوند و داشبورد با کنترل کیفیت تحویل می‌گیرید."></p><svg dir="ltr" viewBox="0 0 260 70"><polyline points="10,58 60,44 110,48 160,26 210,18 250,8" fill="none" stroke="var(--chart1)" stroke-width="3"/><circle cx="250" cy="8" r="5" fill="var(--chart2)"/></svg></article>
+<article class="card"><div class="icon">✎</div><h3 data-en="Support writing" data-fa="نوشتار پشتیبانی"></h3><p data-en="Help-centre articles, macros and ticket summaries for wallet, KYC/AML and transaction topics." data-fa="مقاله مرکز راهنما، پاسخ آماده و خلاصه تیکت برای کیف پول، احراز هویت و تراکنش."></p><svg dir="ltr" viewBox="0 0 260 70"><rect x="10" y="12" width="150" height="10" rx="5" fill="var(--chart1)"/><rect x="10" y="32" width="210" height="10" rx="5" fill="var(--chart3)"/><rect x="10" y="52" width="110" height="10" rx="5" fill="var(--chart2)"/></svg></article>
 </div></section>
 
 <section><div class="eyebrow">Roadmap</div><h2 data-en="From brief to usable file" data-fa="از شرح کار تا فایل قابل استفاده"></h2>

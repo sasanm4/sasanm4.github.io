@@ -41,11 +41,21 @@ details{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margi
 .marquee{display:flex;gap:10px;flex-wrap:wrap}.chip{border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;color:#fff}
 .chip:nth-child(6n+1){background:var(--red)}.chip:nth-child(6n+2){background:var(--orange)}.chip:nth-child(6n+3){background:var(--yellow);color:#111}.chip:nth-child(6n+4){background:var(--green)}.chip:nth-child(6n+5){background:var(--purple)}.chip:nth-child(6n){background:var(--black)}
 :focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+
+/* v3.1 RTL fixes: logo + chart titles must not clip in Persian */
+.brand{direction:ltr;unicode-bidi:isolate;white-space:nowrap;flex:none}
+nav{gap:14px}nav>div:last-child{display:flex;gap:8px;flex:none}nav button{white-space:nowrap}
+svg{direction:ltr;unicode-bidi:isolate;overflow:visible}
+.svgtext{direction:ltr;unicode-bidi:isolate;text-anchor:start}
+[dir=rtl] .eyebrow,[dir=rtl] th{letter-spacing:0;text-transform:none}
+[dir=rtl] h1{line-height:1.25}[dir=rtl] h2,[dir=rtl] h3{line-height:1.4}
+.panel{overflow:hidden}
+@media(max-width:520px){.brand{font-size:15px}nav button{padding:6px 10px;font-size:13px}.wrap{padding:0 16px}}
 </style></head><body>
-<header><div class="wrap"><nav><div class="brand">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
+<header><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
 <main class="wrap">
 <div class="hero"><div><div class="eyebrow">Competitor / Research Matrix</div><h1 data-en="See the market on one page." data-fa="بازار را در یک صفحه ببینید."></h1><p class="lead" data-en="Pricing, features, positioning and gaps for 5, 10 or 20 competitors — sourced, dated and summarised for a decision." data-fa="قیمت، امکانات، جایگاه و شکاف‌های ۵، ۱۰ یا ۲۰ رقیب؛ با منبع، تاریخ و خلاصه تصمیم."></p><a class="cta" href="index.html">Sasan M4</a></div>
-<div class="panel"><svg viewBox="0 0 520 300"><text x="18" y="28" class="svgtext">POSITIONING MAP · illustrative</text><line x1="60" y1="250" x2="480" y2="250" class="svgline"/><line x1="60" y1="250" x2="60" y2="50" class="svgline"/><circle cx="150" cy="190" r="18" fill="var(--chart3)"/><circle cx="240" cy="140" r="24" fill="var(--chart1)"/><circle cx="340" cy="105" r="20" fill="var(--chart2)"/><circle cx="425" cy="70" r="28" fill="var(--chart1)"/><text x="330" y="285" class="svgtext">Price →</text><text x="18" y="70" class="svgtext">Depth</text></svg></div></div>
+<div class="panel"><svg dir="ltr" viewBox="0 0 520 300"><text x="18" y="28" class="svgtext">POSITIONING MAP · illustrative</text><line x1="60" y1="250" x2="480" y2="250" class="svgline"/><line x1="60" y1="250" x2="60" y2="50" class="svgline"/><circle cx="150" cy="190" r="18" fill="var(--chart3)"/><circle cx="240" cy="140" r="24" fill="var(--chart1)"/><circle cx="340" cy="105" r="20" fill="var(--chart2)"/><circle cx="425" cy="70" r="28" fill="var(--chart1)"/><text x="330" y="285" class="svgtext">Price →</text><text x="18" y="70" class="svgtext">Depth</text></svg></div></div>
 <section><h2 data-en="What the matrix contains" data-fa="ماتریس شامل چه چیزهایی است"></h2><table><tr><th>Layer</th><th>Fields</th><th>Output</th></tr><tr><td>Pricing</td><td>Plans, limits, billing notes</td><td>Comparable table</td></tr><tr><td>Features</td><td>Core, integrations, support</td><td>Gap flags</td></tr><tr><td>Positioning</td><td>Audience, promise, proof</td><td>Map + summary</td></tr><tr><td>Sources</td><td>Link + checked date per claim</td><td>Auditable file</td></tr></table></section>
 <section><h2>Packages</h2><div class="grid"><div class="card"><h3>Basic</h3><div class="price">$49</div><p>5 competitors</p></div><div class="card"><h3>Standard</h3><div class="price">$99</div><p>10 competitors</p></div><div class="card"><h3>Premium</h3><div class="price">$199</div><p>20 competitors</p></div></div></section>
 <section><h2 data-en="Roadmap" data-fa="مسیر انجام"></h2><div class="road"><div class="step"><b>List</b><p>Agree competitor set</p></div><div class="step"><b>Collect</b><p>Public sources only</p></div><div class="step"><b>Compare</b><p>Same fields, same date</p></div><div class="step"><b>Summarise</b><p>Gaps and risks</p></div><div class="step"><b>Deliver</b><p>Matrix + decision note</p></div></div></section>
