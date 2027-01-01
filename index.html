@@ -24,14 +24,31 @@ table{width:100%;border-collapse:collapse;background:var(--surface);border:1px s
 .price{font-size:38px;font-weight:800}.muted{color:var(--muted)}footer{padding:42px 0;color:var(--muted);border-top:1px solid var(--line)}
 svg{width:100%;height:auto}.svgtext{fill:var(--muted);font-size:11px}.svgline{stroke:var(--line)}
 @media(max-width:820px){.hero,.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.road{grid-template-columns:1fr}.step{border-top:0;border-inline-start:3px solid var(--line)}}
-</style></head><body>
+
+:root{--red:#dc2626;--yellow:#ca8a04;--orange:#ea580c;--green:#16a34a;--purple:#7c3aed;--black:#111}
+[data-theme=dark]{--red:#f87171;--yellow:#facc15;--orange:#fb923c;--green:#4ade80;--purple:#c084fc;--black:#f5f5f4}
+.badge{display:inline-flex;gap:6px;align-items:center;border:1px dashed var(--line);border-radius:999px;padding:5px 11px;font-size:12px;font-weight:700;background:var(--surface)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.dash{border-top:2px dashed var(--line);margin:34px 0}
+.card{transition:.25s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.09)}
+.card:nth-child(1){border-top:4px solid var(--purple)}.card:nth-child(2){border-top:4px solid var(--green)}.card:nth-child(3){border-top:4px solid var(--orange)}
+.step:nth-child(1):before{background:var(--red)}.step:nth-child(2):before{background:var(--orange)}.step:nth-child(3):before{background:var(--yellow)}.step:nth-child(4):before{background:var(--green)}.step:nth-child(5):before{background:var(--purple)}
+.cta{background:linear-gradient(90deg,var(--black),var(--purple));color:#fff}
+.field{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);margin:6px 0 14px}
+label{font-size:13px;font-weight:700;color:var(--muted)}
+details{border:1px dashed var(--line);border-radius:16px;padding:16px 18px;margin:10px 0;background:var(--surface)}summary{cursor:pointer;font-weight:800}
+.marquee{display:flex;gap:10px;flex-wrap:wrap}.chip{border-radius:999px;padding:7px 13px;font-weight:700;font-size:13px;color:#fff}
+.chip:nth-child(6n+1){background:var(--red)}.chip:nth-child(6n+2){background:var(--orange)}.chip:nth-child(6n+3){background:var(--yellow);color:#111}.chip:nth-child(6n+4){background:var(--green)}.chip:nth-child(6n+5){background:var(--purple)}.chip:nth-child(6n){background:var(--black)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+.popular{border:2px solid var(--purple)!important;position:relative}.popular:before{content:'MOST POPULAR';position:absolute;top:-13px;inset-inline-start:18px;background:var(--purple);color:#fff;padding:3px 10px;border-radius:99px;font-size:11px;font-weight:800}.proof{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-weight:700;border-block:1px dashed var(--line);padding:16px 0}.final{background:linear-gradient(120deg,var(--black),var(--purple));color:#fff;border-radius:26px;padding:36px}.final .muted{color:#e7e5e4}</style></head><body>
 <header><div class="wrap"><nav><div class="brand">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
 <main class="wrap">
 <div class="hero"><div>
 <div class="eyebrow" data-en="Written deliverables · Part-time · Shiraz, Iran" data-fa="تحویل نوشتاری · پاره‌وقت · شیراز، ایران"></div>
 <h1 data-en="Clear work, delivered in writing." data-fa="کار روشن، تحویل نوشتاری."></h1>
 <p class="lead" data-en="Crypto support documentation, competitor research, Excel/PDF data cleanup and practical troubleshooting — scoped, measured and delivered as files you can use." data-fa="مستندات پشتیبانی کریپتو، تحقیق رقبا، پاک‌سازی داده اکسل و PDF و عیب‌یابی کاربردی؛ با دامنه روشن و خروجی قابل استفاده."></p>
-<a class="cta" href="competitor.html" data-en="See competitor research" data-fa="تحقیق رقبا را ببین"></a><a class="ghost" href="https://github.com/sasanm4">GitHub</a>
+<div class="badges"><span class="badge"><i></i>Available part-time</span><span class="badge">Written only</span><span class="badge">Sample first</span><span class="badge">QA checked</span></div><a class="cta" href="competitor.html" data-en="See competitor research" data-fa="تحقیق رقبا را ببین"></a><a class="ghost" href="https://github.com/sasanm4">GitHub</a>
 </div>
 <div class="panel" aria-label="Illustrative deliverable dashboard">
 <svg viewBox="0 0 520 330" role="img"><text x="18" y="28" class="svgtext">DELIVERABLE MAP · illustrative</text>
@@ -41,7 +58,7 @@ svg{width:100%;height:auto}.svgtext{fill:var(--muted);font-size:11px}.svgline{st
 <text x="62" y="295" class="svgtext">Scope</text><text x="152" y="295" class="svgtext">Collect</text><text x="242" y="295" class="svgtext">Analyse</text><text x="332" y="295" class="svgtext">Deliver</text><text x="425" y="295" class="svgtext">Review</text></svg>
 <p class="muted" data-en="Every project moves through the same visible path: scope → collect → analyse → deliver → review." data-fa="هر پروژه مسیر مشخصی دارد: تعریف دامنه، جمع‌آوری، تحلیل، تحویل و بازبینی."></p></div></div>
 
-<div class="stats">
+<div class="proof"><span>✓ Sample first</span><span>✓ Sources linked</span><span>✓ QA + change log</span><span>✓ Fixed-scope packages</span><span>✓ Written delivery</span></div><div class="stats">
 <div class="stat"><strong>7+</strong><span data-en="years crypto support experience" data-fa="سال تجربه پشتیبانی کریپتو"></span></div>
 <div class="stat"><strong>15–20h</strong><span data-en="focused freelance capacity / week" data-fa="ظرفیت متمرکز فریلنس در هفته"></span></div>
 <div class="stat"><strong>4</strong><span data-en="core written service lines" data-fa="خط اصلی خدمات نوشتاری"></span></div>
@@ -74,9 +91,20 @@ svg{width:100%;height:auto}.svgtext{fill:var(--muted);font-size:11px}.svgline{st
 <section><div class="eyebrow">Packages</div><h2 data-en="Competitor research, fixed scope" data-fa="تحقیق رقبا با دامنه ثابت"></h2>
 <div class="grid">
 <div class="card"><h3>Basic</h3><div class="price">$49</div><p>5 competitors · pricing + features matrix · source links</p></div>
-<div class="card"><h3>Standard</h3><div class="price">$99</div><p>10 competitors · positioning + gaps · decision summary</p></div>
+<div class="card popular"><h3>Standard</h3><div class="price">$99</div><p>10 competitors · positioning + gaps · decision summary</p></div>
 <div class="card"><h3>Premium</h3><div class="price">$199</div><p>20 competitors · full matrix · recommendations roadmap</p></div>
 </div></section>
+<section><div class="eyebrow">Toolbox</div><h2>Tools &amp; topics</h2><div class="marquee"><span class="chip">Excel</span><span class="chip">PDF data</span><span class="chip">Competitor research</span><span class="chip">Crypto support</span><span class="chip">KYC / AML</span><span class="chip">Windows</span><span class="chip">Android</span><span class="chip">Adobe</span><span class="chip">Research</span><span class="chip">Documentation</span></div><div class="dash"></div>
+<h2>Start with a small slice</h2><form action="mailto:saemcdio@gmail.com" method="post" enctype="text/plain"><label>Project type</label><select class="field" name="type"><option>Competitor research</option><option>Excel / PDF data</option><option>Support writing</option><option>Troubleshooting</option></select><label>What should the final file contain?</label><textarea class="field" name="brief" rows="4" placeholder="Goal, inputs, deadline..."></textarea><button class="cta" type="submit">Send brief by email</button></form>
+<details><summary>How do we start?</summary><p class="muted">Send the goal and a sample input. I confirm scope, price and deadline in writing before work starts.</p></details>
+<details><summary>Do you join calls?</summary><p class="muted">No. This is written, file-based delivery only — clear briefs, samples and final files.</p></details>
+<details><summary>What if the data is messy?</summary><p class="muted">That is the point: cleanup includes reconciliation, QA checks and a change log.</p></details></section>
+<section><div class="eyebrow">Problem → Solution</div><h2>Messy inputs in. Decision-ready files out.</h2>
+<table><tr><th>Instead of</th><th>You receive</th></tr>
+<tr><td>Scattered competitor pages</td><td>One sourced matrix with gaps and next moves</td></tr>
+<tr><td>Broken PDF tables</td><td>Clean Excel sheets, reconciled totals, QA log</td></tr>
+<tr><td>Repeated support questions</td><td>Help articles and macros your team can reuse</td></tr></table></section>
+<section><div class="final"><h2>Start with a small, fixed-scope slice.</h2><p class="muted">Send the goal and one sample input. Scope, price and deadline are confirmed in writing before work begins.</p><a class="ghost" style="background:#fff;color:#111" href="mailto:saemcdio@gmail.com">Send a brief</a></div></section>
 </main>
 <footer><div class="wrap">Sasan M4 · Shiraz, Iran · Written deliverables only · <a href="https://github.com/sasanm4">github.com/sasanm4</a></div></footer>
 <script>
