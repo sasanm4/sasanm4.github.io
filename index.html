@@ -51,8 +51,21 @@ svg{direction:ltr;unicode-bidi:isolate;overflow:visible}
 [dir=rtl] h1{line-height:1.25}[dir=rtl] h2,[dir=rtl] h3{line-height:1.4}
 .panel{overflow:hidden}
 @media(max-width:520px){.brand{font-size:15px}nav button{padding:6px 10px;font-size:13px}.wrap{padding:0 16px}}
+
+/* v3.2 fixes */
+header,nav{direction:ltr!important}
+.final{background:linear-gradient(120deg,#111827,#4c1d95)!important;color:#fff!important}
+.final h2,.final p{color:#fff!important}.final .muted{color:#e7e5e4!important}
+.cta{background:linear-gradient(90deg,#111827,#6d28d9)!important;color:#fff!important}
+[data-theme=dark] .chip{color:#111!important}
+[data-theme=dark] .chip:nth-child(6n){background:#f5f5f4;color:#111!important}
+[data-theme=dark] button,[data-theme=dark] .ghost{color:var(--ink)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
 </style></head><body>
-<header><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
+<header dir="ltr"><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
 <main class="wrap">
 <div class="hero"><div>
 <div class="eyebrow" data-en="Written deliverables · Part-time · Shiraz, Iran" data-fa="تحویل نوشتاری · پاره‌وقت · شیراز، ایران"></div>
@@ -123,4 +136,8 @@ function apply(){document.documentElement.lang=lang;document.documentElement.dir
 function toggleLang(){lang=lang=='en'?'fa':'en';apply()}
 function toggleTheme(){let d=document.documentElement;d.dataset.theme=d.dataset.theme=='dark'?'light':'dark';localStorage.theme=d.dataset.theme}
 if(localStorage.theme)document.documentElement.dataset.theme=localStorage.theme;apply();
-</script></body></html>
+</script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var els=document.querySelectorAll('section,.card,.stat,.step,.panel,.final');els.forEach(function(e,i){e.classList.add('reveal');e.style.transitionDelay=(i%3)*90+'ms'});var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body></html>
