@@ -64,76 +64,83 @@ header,nav{direction:ltr!important}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 html{scroll-behavior:smooth}
+
+/* v3.3: complete Persian, mobile tables, persistent language */
+.bar{display:block;min-width:64px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px}
+.tablewrap table{min-width:540px}
+@media(max-width:520px){h1{font-size:38px}h2{font-size:28px}.hero{padding:44px 0 30px}section{padding:40px 0}.final{padding:26px 20px}th,td{padding:11px 12px}.cta,.ghost{margin-bottom:10px}}
+.chip:nth-child(6n+2),.chip:nth-child(6n+4){color:#111}
 </style></head><body>
-<header dir="ltr"><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn">◐</button></div></nav></div></header>
+<header dir="ltr"><div class="wrap"><nav><div class="brand" dir="ltr">Sasan <b>M4</b></div><div><button onclick="toggleLang()" aria-label="Switch language / تغییر زبان">EN | فارسی</button> <button onclick="toggleTheme()" id="themeBtn" aria-label="Switch theme / تغییر تم">◐</button></div></nav></div></header>
 <main class="wrap">
 <div class="hero"><div>
 <div class="eyebrow" data-en="Written deliverables · Part-time · Shiraz, Iran" data-fa="تحویل نوشتاری · پاره‌وقت · شیراز، ایران"></div>
 <h1 data-en="Clear work, delivered in writing." data-fa="کار روشن، تحویل نوشتاری."></h1>
 <p class="lead" data-en="Crypto support documentation, competitor research, Excel/PDF data cleanup and practical troubleshooting — scoped, measured and delivered as files you can use." data-fa="مستندات پشتیبانی کریپتو، تحقیق رقبا، پاک‌سازی داده اکسل و PDF و عیب‌یابی کاربردی؛ با دامنه روشن و خروجی قابل استفاده."></p>
-<div class="badges"><span class="badge"><i></i>Available part-time</span><span class="badge">Written only</span><span class="badge">Sample first</span><span class="badge">QA checked</span></div><a class="cta" href="competitor.html" data-en="See competitor research" data-fa="تحقیق رقبا را ببین"></a><a class="ghost" href="https://github.com/sasanm4">GitHub</a>
+<div class="badges"><span class="badge"><i></i><span data-en="Available part-time" data-fa="پاره‌وقت در دسترس"></span></span><span class="badge" data-en="Written only" data-fa="فقط نوشتاری"></span><span class="badge" data-en="Sample first" data-fa="اول نمونه"></span><span class="badge" data-en="QA checked" data-fa="بررسی کیفیت‌شده"></span></div><a class="cta" href="competitor.html" data-en="See competitor research" data-fa="تحقیق رقبا را ببین"></a><a class="ghost" href="https://github.com/sasanm4">GitHub</a>
 </div>
 <div class="panel" aria-label="Illustrative deliverable dashboard">
 <svg dir="ltr" viewBox="0 0 520 330" role="img"><text x="18" y="28" class="svgtext">DELIVERABLE MAP · illustrative</text>
 <line x1="40" y1="270" x2="490" y2="270" class="svgline"/><line x1="40" y1="210" x2="490" y2="210" class="svgline"/><line x1="40" y1="150" x2="490" y2="150" class="svgline"/><line x1="40" y1="90" x2="490" y2="90" class="svgline"/>
 <rect x="70" y="170" width="52" height="100" rx="8" fill="var(--chart3)"/><rect x="160" y="130" width="52" height="140" rx="8" fill="var(--chart1)"/><rect x="250" y="95" width="52" height="175" rx="8" fill="var(--chart2)"/><rect x="340" y="60" width="52" height="210" rx="8" fill="var(--chart1)"/>
 <polyline points="96,165 186,120 276,88 366,52 455,38" fill="none" stroke="var(--accent2)" stroke-width="3"/><circle cx="455" cy="38" r="6" fill="var(--accent2)"/>
-<text x="62" y="295" class="svgtext">Scope</text><text x="152" y="295" class="svgtext">Collect</text><text x="242" y="295" class="svgtext">Analyse</text><text x="332" y="295" class="svgtext">Deliver</text><text x="425" y="295" class="svgtext">Review</text></svg>
+<text x="62" y="295" class="svgtext">Scope</text><text x="152" y="295" class="svgtext" data-en="Collect" data-fa="جمع‌آوری"></text><text x="242" y="295" class="svgtext">Analyse</text><text x="332" y="295" class="svgtext" data-en="Deliver" data-fa="تحویل"></text><text x="425" y="295" class="svgtext">Review</text></svg>
 <p class="muted" data-en="Every project moves through the same visible path: scope → collect → analyse → deliver → review." data-fa="هر پروژه مسیر مشخصی دارد: تعریف دامنه، جمع‌آوری، تحلیل، تحویل و بازبینی."></p></div></div>
 
-<div class="proof"><span>✓ Sample first</span><span>✓ Sources linked</span><span>✓ QA + change log</span><span>✓ Fixed-scope packages</span><span>✓ Written delivery</span></div><div class="stats">
+<div class="proof"><span data-en="✓ Sample first" data-fa="✓ اول نمونه"></span><span data-en="✓ Sources linked" data-fa="✓ منبع‌ها لینک‌شده"></span><span data-en="✓ QA + change log" data-fa="✓ کنترل کیفیت و ثبت تغییرات"></span><span data-en="✓ Fixed-scope packages" data-fa="✓ پکیج با دامنه ثابت"></span><span data-en="✓ Written delivery" data-fa="✓ تحویل نوشتاری"></span></div><div class="stats">
 <div class="stat"><strong>7+</strong><span data-en="years crypto support experience" data-fa="سال تجربه پشتیبانی کریپتو"></span></div>
 <div class="stat"><strong>15–20h</strong><span data-en="focused freelance capacity / week" data-fa="ظرفیت متمرکز فریلنس در هفته"></span></div>
 <div class="stat"><strong>4</strong><span data-en="core written service lines" data-fa="خط اصلی خدمات نوشتاری"></span></div>
 <div class="stat"><strong>100%</strong><span data-en="written, file-based delivery" data-fa="تحویل نوشتاری و فایل‌محور"></span></div></div>
 
-<section><div class="eyebrow">Services</div><h2 data-en="What I can take off your desk" data-fa="چه کاری را از روی میزتان برمی‌دارم"></h2>
+<section><div class="eyebrow" data-en="Services" data-fa="خدمات"></div><h2 data-en="What I can take off your desk" data-fa="چه کاری را از روی میزتان برمی‌دارم"></h2>
 <div class="grid">
 <article class="card"><div class="icon">◈</div><h3 data-en="Competitor research" data-fa="تحقیق رقبا"></h3><p data-en="Structured matrices comparing pricing, features, positioning and gaps — with sources and a short decision summary." data-fa="ماتریس ساخت‌یافته قیمت، امکانات، جایگاه و شکاف‌ها، همراه منبع و خلاصه تصمیم."></p><svg dir="ltr" viewBox="0 0 260 70"><rect x="10" y="38" width="38" height="22" fill="var(--chart3)"/><rect x="70" y="24" width="38" height="36" fill="var(--chart1)"/><rect x="130" y="12" width="38" height="48" fill="var(--chart2)"/><rect x="190" y="28" width="38" height="32" fill="var(--chart1)"/></svg></article>
 <article class="card"><div class="icon">▦</div><h3 data-en="Excel & PDF data" data-fa="داده اکسل و PDF"></h3><p data-en="Messy tables cleaned, reconciled and turned into dashboards with QA checks and a change log." data-fa="جدول‌های به‌هم‌ریخته پاک‌سازی و تطبیق داده می‌شوند و داشبورد با کنترل کیفیت تحویل می‌گیرید."></p><svg dir="ltr" viewBox="0 0 260 70"><polyline points="10,58 60,44 110,48 160,26 210,18 250,8" fill="none" stroke="var(--chart1)" stroke-width="3"/><circle cx="250" cy="8" r="5" fill="var(--chart2)"/></svg></article>
 <article class="card"><div class="icon">✎</div><h3 data-en="Support writing" data-fa="نوشتار پشتیبانی"></h3><p data-en="Help-centre articles, macros and ticket summaries for wallet, KYC/AML and transaction topics." data-fa="مقاله مرکز راهنما، پاسخ آماده و خلاصه تیکت برای کیف پول، احراز هویت و تراکنش."></p><svg dir="ltr" viewBox="0 0 260 70"><rect x="10" y="12" width="150" height="10" rx="5" fill="var(--chart1)"/><rect x="10" y="32" width="210" height="10" rx="5" fill="var(--chart3)"/><rect x="10" y="52" width="110" height="10" rx="5" fill="var(--chart2)"/></svg></article>
 </div></section>
 
-<section><div class="eyebrow">Roadmap</div><h2 data-en="From brief to usable file" data-fa="از شرح کار تا فایل قابل استفاده"></h2>
+<section><div class="eyebrow" data-en="Roadmap" data-fa="مسیر انجام"></div><h2 data-en="From brief to usable file" data-fa="از شرح کار تا فایل قابل استفاده"></h2>
 <div class="road">
-<div class="step"><b>01 · Scope</b><p data-en="Goal, inputs, deadline and acceptance check agreed in writing." data-fa="هدف، ورودی، مهلت و معیار پذیرش کتبی مشخص می‌شود."></p></div>
-<div class="step"><b>02 · Sample</b><p data-en="A small first slice proves format before the full run." data-fa="یک نمونه کوچک قالب خروجی را قبل از اجرای کامل ثابت می‌کند."></p></div>
-<div class="step"><b>03 · Build</b><p data-en="Research, cleanup or writing with sources kept traceable." data-fa="تحقیق، پاک‌سازی یا نوشتن با منبع قابل پیگیری انجام می‌شود."></p></div>
-<div class="step"><b>04 · QA</b><p data-en="Totals, links and edge cases checked before delivery." data-fa="جمع‌ها، لینک‌ها و حالت‌های خاص قبل از تحویل بررسی می‌شوند."></p></div>
-<div class="step"><b>05 · Deliver</b><p data-en="Final file plus a short note on what changed and why." data-fa="فایل نهایی همراه یادداشت کوتاه تغییرات تحویل داده می‌شود."></p></div>
+<div class="step"><b data-en="01 · Scope" data-fa="۰۱ · دامنه"></b><p data-en="Goal, inputs, deadline and acceptance check agreed in writing." data-fa="هدف، ورودی، مهلت و معیار پذیرش کتبی مشخص می‌شود."></p></div>
+<div class="step"><b data-en="02 · Sample" data-fa="۰۲ · نمونه"></b><p data-en="A small first slice proves format before the full run." data-fa="یک نمونه کوچک قالب خروجی را قبل از اجرای کامل ثابت می‌کند."></p></div>
+<div class="step"><b data-en="03 · Build" data-fa="۰۳ · ساخت"></b><p data-en="Research, cleanup or writing with sources kept traceable." data-fa="تحقیق، پاک‌سازی یا نوشتن با منبع قابل پیگیری انجام می‌شود."></p></div>
+<div class="step"><b data-en="04 · QA" data-fa="۰۴ · کنترل کیفیت"></b><p data-en="Totals, links and edge cases checked before delivery." data-fa="جمع‌ها، لینک‌ها و حالت‌های خاص قبل از تحویل بررسی می‌شوند."></p></div>
+<div class="step"><b data-en="05 · Deliver" data-fa="۰۵ · تحویل"></b><p data-en="Final file plus a short note on what changed and why." data-fa="فایل نهایی همراه یادداشت کوتاه تغییرات تحویل داده می‌شود."></p></div>
 </div></section>
 
-<section><div class="eyebrow">Evidence, not claims</div><h2 data-en="How a deliverable is checked" data-fa="خروجی چطور بررسی می‌شود"></h2>
-<table><tr><th>Check</th><th>What you see</th><th>Signal</th></tr>
-<tr><td>Totals reconcile</td><td>Source total = cleaned total, difference explained</td><td><span class="bar"><i style="width:96%"></i></span></td></tr>
-<tr><td>Sources traceable</td><td>Every competitor claim carries its link and date</td><td><span class="bar"><i style="width:92%"></i></span></td></tr>
-<tr><td>Format ready</td><td>Filters, freeze panes, print-ready headings</td><td><span class="bar"><i style="width:90%"></i></span></td></tr>
-<tr><td>Change log</td><td>What was removed, merged or corrected — and why</td><td><span class="bar"><i style="width:88%"></i></span></td></tr></table>
-<p class="muted">Illustrative quality checks from prepared samples; no client results are claimed here.</p></section>
+<section><div class="eyebrow" data-en="Evidence, not claims" data-fa="شاهد، نه ادعا"></div><h2 data-en="How a deliverable is checked" data-fa="خروجی چطور بررسی می‌شود"></h2>
+<div class="tablewrap"><table><tr><th data-en="Check" data-fa="بررسی"></th><th data-en="What you see" data-fa="آنچه می‌بینید"></th><th data-en="Signal" data-fa="نشانه"></th></tr>
+<tr><td data-en="Totals reconcile" data-fa="جمع‌ها تطبیق دارند"></td><td data-en="Source total = cleaned total, difference explained" data-fa="جمع منبع با جمع پاک‌سازی‌شده برابر است و اختلاف توضیح داده می‌شود"></td><td><span class="bar"><i style="width:96%"></i></span></td></tr>
+<tr><td data-en="Sources traceable" data-fa="منبع‌ها قابل پیگیری‌اند"></td><td data-en="Every competitor claim carries its link and date" data-fa="هر ادعا درباره رقبا لینک و تاریخ دارد"></td><td><span class="bar"><i style="width:92%"></i></span></td></tr>
+<tr><td data-en="Format ready" data-fa="قالب آماده تحویل"></td><td data-en="Filters, freeze panes, print-ready headings" data-fa="فیلتر، ثابت‌کردن سطرها و تیتر آماده چاپ"></td><td><span class="bar"><i style="width:90%"></i></span></td></tr>
+<tr><td data-en="Change log" data-fa="ثبت تغییرات"></td><td data-en="What was removed, merged or corrected — and why" data-fa="چه چیزی حذف، ادغام یا اصلاح شد و چرا"></td><td><span class="bar"><i style="width:88%"></i></span></td></tr></table></div>
+<p class="muted" data-en="Illustrative quality checks from prepared samples; no client results are claimed here." data-fa="این‌ها بررسی‌های نمونه‌های آماده‌اند؛ اینجا نتیجه مشتری ادعا نمی‌شود."></p></section>
 
-<section><div class="eyebrow">Packages</div><h2 data-en="Competitor research, fixed scope" data-fa="تحقیق رقبا با دامنه ثابت"></h2>
+<section><div class="eyebrow" data-en="Packages" data-fa="پکیج‌ها"></div><h2 data-en="Competitor research, fixed scope" data-fa="تحقیق رقبا با دامنه ثابت"></h2>
 <div class="grid">
-<div class="card"><h3>Basic</h3><div class="price">$49</div><p>5 competitors · pricing + features matrix · source links</p></div>
-<div class="card popular"><h3>Standard</h3><div class="price">$99</div><p>10 competitors · positioning + gaps · decision summary</p></div>
-<div class="card"><h3>Premium</h3><div class="price">$199</div><p>20 competitors · full matrix · recommendations roadmap</p></div>
+<div class="card"><h3 data-en="Basic" data-fa="پایه"></h3><div class="price">$49</div><p data-en="5 competitors · pricing + features matrix · source links" data-fa="۵ رقیب · ماتریس قیمت و امکانات · لینک منبع"></p></div>
+<div class="card popular"><h3 data-en="Standard" data-fa="استاندارد"></h3><div class="price">$99</div><p data-en="10 competitors · positioning + gaps · decision summary" data-fa="۱۰ رقیب · جایگاه و شکاف‌ها · خلاصه تصمیم"></p></div>
+<div class="card"><h3 data-en="Premium" data-fa="پیشرفته"></h3><div class="price">$199</div><p data-en="20 competitors · full matrix · recommendations roadmap" data-fa="۲۰ رقیب · ماتریس کامل · مسیر پیشنهادها"></p></div>
 </div></section>
-<section><div class="eyebrow">Toolbox</div><h2>Tools &amp; topics</h2><div class="marquee"><span class="chip">Excel</span><span class="chip">PDF data</span><span class="chip">Competitor research</span><span class="chip">Crypto support</span><span class="chip">KYC / AML</span><span class="chip">Windows</span><span class="chip">Android</span><span class="chip">Adobe</span><span class="chip">Research</span><span class="chip">Documentation</span></div><div class="dash"></div>
-<h2>Start with a small slice</h2><form action="mailto:saemcdio@gmail.com" method="post" enctype="text/plain"><label>Project type</label><select class="field" name="type"><option>Competitor research</option><option>Excel / PDF data</option><option>Support writing</option><option>Troubleshooting</option></select><label>What should the final file contain?</label><textarea class="field" name="brief" rows="4" placeholder="Goal, inputs, deadline..."></textarea><button class="cta" type="submit">Send brief by email</button></form>
-<details><summary>How do we start?</summary><p class="muted">Send the goal and a sample input. I confirm scope, price and deadline in writing before work starts.</p></details>
-<details><summary>Do you join calls?</summary><p class="muted">No. This is written, file-based delivery only — clear briefs, samples and final files.</p></details>
-<details><summary>What if the data is messy?</summary><p class="muted">That is the point: cleanup includes reconciliation, QA checks and a change log.</p></details></section>
-<section><div class="eyebrow">Problem → Solution</div><h2>Messy inputs in. Decision-ready files out.</h2>
-<table><tr><th>Instead of</th><th>You receive</th></tr>
-<tr><td>Scattered competitor pages</td><td>One sourced matrix with gaps and next moves</td></tr>
-<tr><td>Broken PDF tables</td><td>Clean Excel sheets, reconciled totals, QA log</td></tr>
-<tr><td>Repeated support questions</td><td>Help articles and macros your team can reuse</td></tr></table></section>
-<section><div class="final"><h2>Start with a small, fixed-scope slice.</h2><p class="muted">Send the goal and one sample input. Scope, price and deadline are confirmed in writing before work begins.</p><a class="ghost" style="background:#fff;color:#111" href="mailto:saemcdio@gmail.com">Send a brief</a></div></section>
+<section><div class="eyebrow" data-en="Toolbox" data-fa="ابزارها"></div><h2 data-en="Tools &amp;amp; topics" data-fa="ابزارها و موضوع‌ها"></h2><div class="marquee"><span class="chip" data-en="Excel" data-fa="اکسل"></span><span class="chip" data-en="PDF data" data-fa="داده PDF"></span><span class="chip" data-en="Competitor research" data-fa="تحقیق رقبا"></span><span class="chip" data-en="Crypto support" data-fa="پشتیبانی کریپتو"></span><span class="chip">KYC / AML</span><span class="chip" data-en="Windows" data-fa="ویندوز"></span><span class="chip" data-en="Android" data-fa="اندروید"></span><span class="chip" data-en="Adobe" data-fa="ادوبی"></span><span class="chip" data-en="Research" data-fa="تحقیق"></span><span class="chip" data-en="Documentation" data-fa="مستندسازی"></span></div><div class="dash"></div>
+<h2 data-en="Start with a small slice" data-fa="با یک بخش کوچک شروع کنید"></h2><form action="mailto:saemcdio@gmail.com" method="post" enctype="text/plain"><label data-en="Project type" data-fa="نوع پروژه"></label><select id="ptype" class="field" name="type"><option data-en="Competitor research" data-fa="تحقیق رقبا"></option><option data-en="Excel / PDF data" data-fa="داده اکسل و PDF"></option><option data-en="Support writing" data-fa="نوشتار پشتیبانی"></option><option data-en="Troubleshooting" data-fa="عیب‌یابی"></option></select><label for="brief" data-en="What should the final file contain?" data-fa="فایل نهایی باید شامل چه چیزی باشد؟"></label><textarea id="brief" class="field" name="brief" rows="4" placeholder="Goal, inputs, deadline..."></textarea><button class="cta" type="submit" data-en="Send brief by email" data-fa="شرح کار را با ایمیل بفرستید"></button></form>
+<details><summary data-en="How do we start?" data-fa="چطور شروع می‌کنیم؟"></summary><p class="muted" data-en="Send the goal and a sample input. I confirm scope, price and deadline in writing before work starts." data-fa="هدف و یک ورودی نمونه بفرستید؛ پیش از شروع، دامنه، قیمت و مهلت را کتبی تأیید می‌کنم."></p></details>
+<details><summary data-en="Do you join calls?" data-fa="در تماس شرکت می‌کنید؟"></summary><p class="muted" data-en="No. This is written, file-based delivery only — clear briefs, samples and final files." data-fa="نه؛ تحویل فقط نوشتاری و فایل‌محور است: شرح روشن، نمونه و فایل نهایی."></p></details>
+<details><summary data-en="What if the data is messy?" data-fa="اگر داده‌ها به‌هم‌ریخته باشند چه؟"></summary><p class="muted" data-en="That is the point: cleanup includes reconciliation, QA checks and a change log." data-fa="دقیقاً برای همین است: پاک‌سازی شامل تطبیق، کنترل کیفیت و ثبت تغییرات می‌شود."></p></details></section>
+<section><div class="eyebrow" data-en="Problem → Solution" data-fa="مسئله و راه‌حل"></div><h2 data-en="Messy inputs in. Decision-ready files out." data-fa="ورودی به‌هم‌ریخته، خروجی آماده تصمیم."></h2>
+<div class="tablewrap"><table><tr><th data-en="Instead of" data-fa="به‌جای"></th><th data-en="You receive" data-fa="دریافت می‌کنید"></th></tr>
+<tr><td data-en="Scattered competitor pages" data-fa="صفحه‌های پراکنده رقبا"></td><td data-en="One sourced matrix with gaps and next moves" data-fa="یک ماتریس منبع‌دار با شکاف‌ها و قدم‌های بعدی"></td></tr>
+<tr><td data-en="Broken PDF tables" data-fa="جدول‌های خراب PDF"></td><td data-en="Clean Excel sheets, reconciled totals, QA log" data-fa="شیت‌های تمیز اکسل، جمع‌های تطبیق‌یافته و گزارش کیفیت"></td></tr>
+<tr><td data-en="Repeated support questions" data-fa="پرسش‌های تکراری پشتیبانی"></td><td data-en="Help articles and macros your team can reuse" data-fa="مقاله‌های راهنما و پاسخ‌های آماده قابل استفاده برای تیم شما"></td></tr></table></div></section>
+<section><div class="final"><h2 data-en="Start with a small, fixed-scope slice." data-fa="با یک بخش کوچک و دامنه ثابت شروع کنید."></h2><p class="muted" data-en="Send the goal and one sample input. Scope, price and deadline are confirmed in writing before work begins." data-fa="هدف و یک ورودی نمونه بفرستید؛ دامنه، قیمت و مهلت پیش از شروع کتبی تأیید می‌شود."></p><a class="ghost" style="background:#fff;color:#111" href="mailto:saemcdio@gmail.com" data-en="Send a brief" data-fa="شرح کار بفرستید"></a></div></section>
 </main>
-<footer><div class="wrap">Sasan M4 · Shiraz, Iran · Written deliverables only · <a href="https://github.com/sasanm4">github.com/sasanm4</a></div></footer>
+<footer><div class="wrap"><span data-en="Sasan M4 · Shiraz, Iran · Written deliverables only" data-fa="Sasan M4 · شیراز، ایران · فقط تحویل نوشتاری"></span> · <a href="https://github.com/sasanm4">github.com/sasanm4</a></div></footer>
 <script>
-let lang=new URLSearchParams(location.search).get('lang')||'en';
-function apply(){document.documentElement.lang=lang;document.documentElement.dir=lang=='fa'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang])}
-function toggleLang(){lang=lang=='en'?'fa':'en';apply()}
+let lang=new URLSearchParams(location.search).get('lang')||localStorage.lang||'en';
+function apply(){document.documentElement.lang=lang;document.documentElement.dir=lang=='fa'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);var b=document.getElementById('brief');if(b)b.placeholder=lang=='fa'?'هدف، ورودی‌ها و مهلت...':'Goal, inputs, deadline...';document.title=lang=='fa'?(location.pathname.includes('competitor')?'Sasan M4 — ماتریس تحقیق رقبا':'Sasan M4 — تحویل نوشتاری، تحقیق و خودکارسازی'):document.title}
+function toggleLang(){lang=lang=='en'?'fa':'en';localStorage.lang=lang;apply()}
 function toggleTheme(){let d=document.documentElement;d.dataset.theme=d.dataset.theme=='dark'?'light':'dark';localStorage.theme=d.dataset.theme}
 if(localStorage.theme)document.documentElement.dataset.theme=localStorage.theme;apply();
 </script>
